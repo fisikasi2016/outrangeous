@@ -1,0 +1,8 @@
+OUTRANGEOUS V1 — PRUEBA DE MOTOR MULTIJUGADOR
+1. Abre esta carpeta en VS Code. En firebase-config.js sustituye PEGA_AQUI_TU_API_KEY por la clave web de Firebase (Configuración del proyecto > General > Tus aplicaciones). No introduzcas tu contraseña en ningún archivo.
+2. En Firebase Realtime Database > Reglas, sustituye el contenido por database.rules.json y publica. No uses modo de prueba. Confirma que Authentication tiene correo/contraseña y anónimo habilitados.
+3. Sube estos archivos a un repositorio público GitHub y activa Settings > Pages > Deploy from a branch > main > /(root). Para pruebas locales usa un servidor HTTP (p. ej. Live Server), no file://.
+4. Abre la URL publicada, entra como profesor con tu cuenta Firebase y crea partida. En otro navegador o dispositivo entra como alumno, escribe PIN y apodo. Prueba cambiar colores y comprueba la lista de participantes.
+5. Si falla la autenticación revisa Authentication > Settings > Authorized domains y añade el dominio de GitHub Pages si corresponde. No compartas credenciales.
+6. Finaliza la sala antes de cerrar la sesión. Si cierras la pestaña sin finalizar, puedes borrar la sala manualmente en la consola Firebase.
+ALCANCE: V1 únicamente; no incluye preguntas, temporizador, equipos, puntuaciones ni QR. La presencia se elimina al desconectar; todavía no hay reconexión automática ni recuperación de sala del profesor. Usar apodos ficticios para pruebas. No probado contra tu Firebase real; verificar permisos y concurrencia antes de usar con alumnado. Las reglas permiten consultar el estado de una sala por PIN a usuarios anónimos; no permiten leer la lista de otros jugadores. El PIN no es un secreto de alta seguridad. No almacenar información sensible.

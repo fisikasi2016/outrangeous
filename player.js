@@ -1,0 +1,7 @@
+import {db,auth} from './firebase-config.js';
+import {signInAnonymously} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
+import {ref,get,set,onValue,remove,onDisconnect,serverTimestamp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
+const $=id=>document.getElementById(id);let member=null,off=null,disconnect=null;
+const guard=fn=>async e=>{e?.preventDefault();$('error').textContent='';try{await fn()}catch(err){$('error').textContent=err.message}};
+$('join').onsubmit=guard(async()=>{const pin=$('pin').value.trim(),nick=$('nick').value.trim();if(!/^\d{6}$/.test(pin)||!nick)throw Error('PINa edo ezizena ez da zuzena.');const u=auth.currentUser?.isAnonymous?auth.currentUser:(await signInAnonymously(auth)).user;const state=ref(db,'rooms/'+pin+'/state');const s=await get(state);if(s.val()?.status!=='lobby')throw Error('Partida ez dago erabilgarri.');member=ref(db,'rooms/'+pin+'/players/'+u.uid);await set(member,{nick,joinedAt:serverTimestamp()});disconnect=onDisconnect(member);await disconnect.remove();$('name').textContent=nick;$('join').hidden=true;$('game').hidden=false;off=onValue(state,s=>{const v=s.val();$('status').textContent=v?'Konektatuta · irakaslearen zain':'Partida amaitu da';if(v)$('swatch').style.background=v.color},err=>$('error').textContent=err.message)});
+$('leave').onclick=guard(async()=>{off?.();if(member)await remove(member).catch(()=>{});await disconnect?.cancel().catch(()=>{});member=null;$('join').hidden=false;$('game').hidden=true});

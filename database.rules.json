@@ -1,0 +1,22 @@
+{
+  "rules": {
+    ".read": "auth != null && auth.uid === 'IO35sa2jfdMQd4B0Qgak3rSZhKM2'",
+    ".write": "auth != null && auth.uid === 'IO35sa2jfdMQd4B0Qgak3rSZhKM2'",
+    "rooms": {
+      "$pin": {
+        "state": {
+          ".read": "auth != null && auth.token.firebase.sign_in_provider === 'anonymous' && $pin.matches(/^[0-9]{6}$/)"
+        },
+        "players": {
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'anonymous' && (!newData.exists() || root.child('rooms').child($pin).child('state').child('status').val() === 'lobby')",
+            ".validate": "newData.hasChildren(['nick', 'joinedAt'])",
+            "nick": {".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"},
+            "joinedAt": {".validate": "newData.isNumber() && newData.val() <= now"},
+            "$other": {".validate": false}
+          }
+        }
+      }
+    }
+  }
+}
