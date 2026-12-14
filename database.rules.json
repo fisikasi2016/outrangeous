@@ -46,6 +46,16 @@
               }
             }
           }
+        },
+        "privateResults": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid && root.child('rooms').child($pin).child('players').child($uid).exists()"
+          }
+        },
+        "personalScores": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid && root.child('rooms').child($pin).child('players').child($uid).exists()"
+          }
         }
       }
     }

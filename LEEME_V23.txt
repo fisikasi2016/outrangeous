@@ -1,0 +1,8 @@
+OUTRANGEOUS V2.3 — actualización acumulativa desde V2.0
+1. Conserva firebase-config.js. Copia todos los archivos de este ZIP en la raíz y sustituye los anteriores.
+2. Publica database.rules.json en Firebase > Realtime Database > Reglas.
+3. Sube a GitHub y verifica el despliegue. Recarga ambos dispositivos y crea partida nueva.
+4. Cada acierto suma 1 + número de aciertos estrictamente menos precisos; fallos y ausencias 0. Empates: misma puntuación. Equipos: suma individual.
+5. Gráficas en profesor y alumnado (si se permite compartir intervalos). Ventana simétrica centrada en la solución, basada en la mediana inferior de distancias de los aciertos, con margen del 25% y amplitud mínima. Si no hay aciertos, ventana de referencia. Los intervalos lejanos no amplían la ventana: se recortan con flechas o se omiten si quedan totalmente fuera. El intervalo original sigue indicado en texto si es visible. Escala logarítmica para preguntas de cociente.
+6. Rondas de 45 segundos, cierre al responder todos o agotarse el tiempo, siguiente pregunta manual. Mantén abierta la pantalla del profesor para el cierre automático.
+7. Los puntos y la clasificación siempre se muestran. Los intervalos compartidos previamente no pueden retirarse de la memoria de quien los vio.
