@@ -1,8 +1,10 @@
-OUTRANGEOUS V1 — PRUEBA DE MOTOR MULTIJUGADOR
-1. Abre esta carpeta en VS Code. En firebase-config.js sustituye PEGA_AQUI_TU_API_KEY por la clave web de Firebase (Configuración del proyecto > General > Tus aplicaciones). No introduzcas tu contraseña en ningún archivo.
-2. En Firebase Realtime Database > Reglas, sustituye el contenido por database.rules.json y publica. No uses modo de prueba. Confirma que Authentication tiene correo/contraseña y anónimo habilitados.
-3. Sube estos archivos a un repositorio público GitHub y activa Settings > Pages > Deploy from a branch > main > /(root). Para pruebas locales usa un servidor HTTP (p. ej. Live Server), no file://.
-4. Abre la URL publicada, entra como profesor con tu cuenta Firebase y crea partida. En otro navegador o dispositivo entra como alumno, escribe PIN y apodo. Prueba cambiar colores y comprueba la lista de participantes.
-5. Si falla la autenticación revisa Authentication > Settings > Authorized domains y añade el dominio de GitHub Pages si corresponde. No compartas credenciales.
-6. Finaliza la sala antes de cerrar la sesión. Si cierras la pestaña sin finalizar, puedes borrar la sala manualmente en la consola Firebase.
-ALCANCE: V1 únicamente; no incluye preguntas, temporizador, equipos, puntuaciones ni QR. La presencia se elimina al desconectar; todavía no hay reconexión automática ni recuperación de sala del profesor. Usar apodos ficticios para pruebas. No probado contra tu Firebase real; verificar permisos y concurrencia antes de usar con alumnado. Las reglas permiten consultar el estado de una sala por PIN a usuarios anónimos; no permiten leer la lista de otros jugadores. El PIN no es un secreto de alta seguridad. No almacenar información sensible.
+OUTRANGEOUS V2 — actualización de la V1
+IMPORTANTE: conserva tu firebase-config.js actual, con la API key que ya funciona. No se incluye en este ZIP. Haz copia de seguridad de la V1.
+1. Copia los archivos del ZIP a la raíz del proyecto existente y sustituye los anteriores (excepto firebase-config.js, que se conserva).
+2. En Firebase Realtime Database > Reglas, publica database.rules.json. No uses las reglas de V1.
+3. Sube los cambios a GitHub y comprueba Actions. Abre una nueva partida; no reutilices las antiguas.
+4. Prueba con dos navegadores: pregunta lineal, científica, respuesta fuera de plazo, clasificación, nueva ronda y equipos.
+La respuesta correcta se guarda separada del estado público y no se revela hasta el cierre. Los alumnos no pueden escribir puntuaciones. El servidor comprueba plazo, identidad y una respuesta por ronda. El profesor valida numéricamente las respuestas antes de puntuarlas.
+Puntuación provisional: entre intervalos correctos, el más estrecho recibe tantos puntos como respuestas correctas, el siguiente uno menos; empates comparten rango. Incorrectos 0. En equipos se suman los puntos de los miembros. No es una reproducción verificada de las reglas originales.
+Banco de 8 preguntas, ampliable desde el panel; las nuevas preguntas se guardan en localStorage del navegador del profesor. La unidad es fija por pregunta. El criterio logarítmico exige límites positivos. El gráfico usa log10 para las preguntas logarítmicas. Dependencias CDN: KaTeX, Decimal.js y Firebase. Requiere internet. No se incluye QR ni histórico persistente de partidas. La sala se elimina al finalizar. Los jugadores registrados se conservan hasta que termine la sala para permitir reconexión; el contador no es presencia instantánea.
+Pruebas: sintaxis JS y JSON, no validación en Firebase real ni prueba de carga. Mantén una copia de las reglas anteriores para revertir si fuera necesario.

@@ -1,0 +1,10 @@
+[
+{"text":"Zenbat hezur ditu gizaki heldu batek?","answer":"206","mode":"linear","unit":"hezur"},
+{"text":"Zenbat molekula daude ur mol batean?","answer":"6.02214076e23","mode":"log","unit":"molekula"},
+{"text":"Zein da elektroiaren masa?","answer":"9.109e-31","mode":"log","unit":"kg"},
+{"text":"Zenbatekoa da argiaren abiadura hutsean?","answer":"299792458","mode":"log","unit":"m/s"},
+{"text":"Zein da $\\mathrm{H_2O}$ molekularen masa molarra?","answer":"18.015","mode":"linear","unit":"g/mol"},
+{"text":"Zenbatekoa da zero absolutua Celsius eskalan?","answer":"-273.15","mode":"linear","unit":"°C"},
+{"text":"Zenbat segundo ditu egun batek?","answer":"86400","mode":"linear","unit":"s"},
+{"text":"Zenbatekoa da Lurraren batez besteko erradioa?","answer":"6371","mode":"linear","unit":"km"}
+]

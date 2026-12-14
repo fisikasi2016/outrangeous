@@ -9,11 +9,42 @@
         },
         "players": {
           "$uid": {
-            ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'anonymous' && (!newData.exists() || root.child('rooms').child($pin).child('state').child('status').val() === 'lobby')",
-            ".validate": "newData.hasChildren(['nick', 'joinedAt'])",
-            "nick": {".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"},
-            "joinedAt": {".validate": "newData.isNumber() && newData.val() <= now"},
-            "$other": {".validate": false}
+            ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'anonymous' && root.child('rooms').child($pin).child('state').child('status').val() === 'lobby' && newData.exists()",
+            ".validate": "newData.hasChildren(['nick','team','joinedAt'])",
+            "nick": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"
+            },
+            "joinedAt": {
+              ".validate": "newData.isNumber() && newData.val() <= now"
+            },
+            "$other": {
+              ".validate": false
+            },
+            ".read": "auth != null && auth.uid === $uid",
+            "team": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"
+            }
+          }
+        },
+        "answers": {
+          "$round": {
+            "$uid": {
+              ".read": "auth != null && auth.uid === $uid",
+              ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'anonymous' && !data.exists() && newData.exists() && root.child('rooms').child($pin).child('players').child($uid).exists() && root.child('rooms').child($pin).child('state').child('status').val() === 'question' && root.child('rooms').child($pin).child('state').child('round').val() + '' === $round && now <= root.child('rooms').child($pin).child('state').child('deadline').val()",
+              ".validate": "newData.hasChildren(['lo','hi','at'])",
+              "lo": {
+                ".validate": "newData.isString() && newData.val().length <= 80 && newData.val().matches(/^-?[0-9]+(\\.[0-9]+)?(e[+-]?[0-9]+)?$/)"
+              },
+              "hi": {
+                ".validate": "newData.isString() && newData.val().length <= 80 && newData.val().matches(/^-?[0-9]+(\\.[0-9]+)?(e[+-]?[0-9]+)?$/)"
+              },
+              "at": {
+                ".validate": "newData.isNumber() && newData.val() <= now"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
           }
         }
       }
