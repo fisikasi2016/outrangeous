@@ -1,10 +1,258 @@
 [
-{"text":"Zenbat hezur ditu gizaki heldu batek?","answer":"206","mode":"linear","unit":"hezur"},
-{"text":"Zenbat molekula daude ur mol batean?","answer":"6.02214076e23","mode":"log","unit":"molekula"},
-{"text":"Zein da elektroiaren masa?","answer":"9.109e-31","mode":"log","unit":"kg"},
-{"text":"Zenbatekoa da argiaren abiadura hutsean?","answer":"299792458","mode":"log","unit":"m/s"},
-{"text":"Zein da $\\mathrm{H_2O}$ molekularen masa molarra?","answer":"18.015","mode":"linear","unit":"g/mol"},
-{"text":"Zenbatekoa da zero absolutua Celsius eskalan?","answer":"-273.15","mode":"linear","unit":"°C"},
-{"text":"Zenbat segundo ditu egun batek?","answer":"86400","mode":"linear","unit":"s"},
-{"text":"Zenbatekoa da Lurraren batez besteko erradioa?","answer":"6371","mode":"linear","unit":"km"}
+  {
+    "id": "q001",
+    "category": "fisika",
+    "text": "Zenbatekoa da argiaren abiadura hutsean, gutxi gorabehera (km/s)?",
+    "answer": "299792",
+    "mode": "linear",
+    "unit": "km/s"
+  },
+  {
+    "id": "q002",
+    "category": "fisika",
+    "text": "Zein da elektroiaren masa, gutxi gorabehera (kg)?",
+    "answer": "9.11e-31",
+    "mode": "log",
+    "unit": "kg"
+  },
+  {
+    "id": "q003",
+    "category": "fisika",
+    "text": "Zenbatekoa da zero absolutua Celsius eskalan (°C)?",
+    "answer": "-273.15",
+    "mode": "linear",
+    "unit": "°C"
+  },
+  {
+    "id": "q004",
+    "category": "fisika",
+    "text": "Zenbatekoa da protoiaren masa, gutxi gorabehera (kg)?",
+    "answer": "1.67e-27",
+    "mode": "log",
+    "unit": "kg"
+  },
+  {
+    "id": "q005",
+    "category": "fisika",
+    "text": "Zenbatekoa da grabitatearen azelerazio estandarra Lurraren gainazalean, gutxi gorabehera (m/s²)?",
+    "answer": "9.81",
+    "mode": "linear",
+    "unit": "m/s²"
+  },
+  {
+    "id": "q006",
+    "category": "fisika",
+    "text": "Zenbat segundo ditu egun batek (s)?",
+    "answer": "86400",
+    "mode": "linear",
+    "unit": "s"
+  },
+  {
+    "id": "q007",
+    "category": "kimika",
+    "text": "Zenbat molekula daude ur mol batean, gutxi gorabehera (molekula kopurua)?",
+    "answer": "6.02e23",
+    "mode": "log",
+    "unit": "molekula"
+  },
+  {
+    "id": "q008",
+    "category": "kimika",
+    "text": "Zein da $\\mathrm{H_2O}$ molekularen masa molarra, gutxi gorabehera (g/mol)?",
+    "answer": "18.02",
+    "mode": "linear",
+    "unit": "g/mol"
+  },
+  {
+    "id": "q009",
+    "category": "kimika",
+    "text": "Zenbatekoa da sodioaren zenbaki atomikoa (protoi kopurua)?",
+    "answer": "11",
+    "mode": "linear",
+    "unit": "protoi"
+  },
+  {
+    "id": "q010",
+    "category": "kimika",
+    "text": "Zein da $\\mathrm{CO_2}$-ren masa molarra, gutxi gorabehera (g/mol)?",
+    "answer": "44.01",
+    "mode": "linear",
+    "unit": "g/mol"
+  },
+  {
+    "id": "q011",
+    "category": "kimika",
+    "text": "Zenbat atomo daude oxigeno molekula batean, $\\mathrm{O_2}$ (atomo kopurua)?",
+    "answer": "2",
+    "mode": "linear",
+    "unit": "atomo"
+  },
+  {
+    "id": "q012",
+    "category": "kimika",
+    "text": "Zenbatekoa da ur puruaren pH-a 25 °C-an (unitaterik gabe)?",
+    "answer": "7",
+    "mode": "linear",
+    "unit": "unitaterik gabe"
+  },
+  {
+    "id": "q013",
+    "category": "biologia",
+    "text": "Zenbat hezur ditu gizaki heldu batek normalean (hezur kopurua)?",
+    "answer": "206",
+    "mode": "linear",
+    "unit": "hezur"
+  },
+  {
+    "id": "q014",
+    "category": "biologia",
+    "text": "Zenbat kromosoma ditu gizakiaren zelula somatiko diploide batek (kromosoma kopurua)?",
+    "answer": "46",
+    "mode": "linear",
+    "unit": "kromosoma"
+  },
+  {
+    "id": "q015",
+    "category": "biologia",
+    "text": "Zenbat ganbera ditu gizakiaren bihotzak (ganbera kopurua)?",
+    "answer": "4",
+    "mode": "linear",
+    "unit": "ganbera"
+  },
+  {
+    "id": "q016",
+    "category": "biologia",
+    "text": "Zenbat bikote saihets ditu gizakiak normalean (bikote kopurua)?",
+    "answer": "12",
+    "mode": "linear",
+    "unit": "bikote"
+  },
+  {
+    "id": "q017",
+    "category": "biologia",
+    "text": "Zenbat hortz ditu heldu baten hortzeria osoak, hagin jakituriazkoak barne (hortz kopurua)?",
+    "answer": "32",
+    "mode": "linear",
+    "unit": "hortz"
+  },
+  {
+    "id": "q018",
+    "category": "kultura",
+    "text": "Zein urtetan jaio zen William Shakespeare (urtea)?",
+    "answer": "1564",
+    "mode": "linear",
+    "unit": "urtea"
+  },
+  {
+    "id": "q019",
+    "category": "kultura",
+    "text": "Zein urtetan iritsi zen Apollo 11 Ilargira (urtea)?",
+    "answer": "1969",
+    "mode": "linear",
+    "unit": "urtea"
+  },
+  {
+    "id": "q020",
+    "category": "kultura",
+    "text": "Zenbat tekla ditu piano estandar batek (tekla kopurua)?",
+    "answer": "88",
+    "mode": "linear",
+    "unit": "tekla"
+  },
+  {
+    "id": "q021",
+    "category": "kultura",
+    "text": "Zenbat laukitxo ditu xake-taula batek (laukitxo kopurua)?",
+    "answer": "64",
+    "mode": "linear",
+    "unit": "laukitxo"
+  },
+  {
+    "id": "q022",
+    "category": "kultura",
+    "text": "Zenbat letra ditu euskararen alfabeto estandarrak (letra kopurua)?",
+    "answer": "27",
+    "mode": "linear",
+    "unit": "letra"
+  },
+  {
+    "id": "q023",
+    "category": "geografia",
+    "text": "Zenbatekoa da Lurraren batez besteko erradioa, gutxi gorabehera (km)?",
+    "answer": "6371",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "q024",
+    "category": "geografia",
+    "text": "Zenbatekoa da Lurraren ekuatorearen luzera, gutxi gorabehera (km)?",
+    "answer": "40075",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "q025",
+    "category": "geografia",
+    "text": "Zenbatekoa da Everest mendiaren garaiera, metrotara biribilduta (m)?",
+    "answer": "8849",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "q026",
+    "category": "geografia",
+    "text": "Zenbat kilometro daude Ipar polotik Hego polora meridiano batean, gutxi gorabehera (km)?",
+    "answer": "20004",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "q027",
+    "category": "geografia",
+    "text": "Zenbatekoa da Lurraren eta Ilargiaren arteko batez besteko distantzia, gutxi gorabehera (km)?",
+    "answer": "384400",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "q028",
+    "category": "kirolak",
+    "text": "Zenbat metro ditu maratoi batek (m)?",
+    "answer": "42195",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "q029",
+    "category": "kirolak",
+    "text": "Zenbat jokalari ditu saskibaloi talde batek kantxan aldi berean (jokalari kopurua)?",
+    "answer": "5",
+    "mode": "linear",
+    "unit": "jokalari"
+  },
+  {
+    "id": "q030",
+    "category": "kirolak",
+    "text": "Zenbat minutu irauten du FIBAko saskibaloi partida arruntak, luzapenik gabe (min)?",
+    "answer": "40",
+    "mode": "linear",
+    "unit": "min"
+  },
+  {
+    "id": "q031",
+    "category": "kirolak",
+    "text": "Zenbat metro ditu olinpiar igerileku luze batek (m)?",
+    "answer": "50",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "q032",
+    "category": "kirolak",
+    "text": "Zenbat jokalari ditu futbol talde batek zelaian hasieran, atezaina barne (jokalari kopurua)?",
+    "answer": "11",
+    "mode": "linear",
+    "unit": "jokalari"
+  }
 ]
