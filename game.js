@@ -12,17 +12,29 @@ export function numericInput(raw, exponent=null){
  let base=d.toFixed();
  if(exponent===null)return base;
  let e=normalizeNumeric(exponent);if(!/^[+-]?\d+$/.test(e)||Math.abs(Number(e))>300)throw Error('Berretzaile baliogabea (-300…300).');
+ // Multiplication by 10^0 is the identity; ordinary limits are valid here.
+ if(Number(e)===0)return base;
  if(!d.isZero()&&(d.abs().lt(1)||d.abs().gte(10)))throw Error('Notazio zientifikoa: koefizientea 1 eta 10 artekoa izan behar da (balio absolutuan).');
  let n=d.times(D(10).pow(Number(e)));if(!n.isZero()&&Math.abs(n.e)>300)throw Error('Magnitude handiegia.');
  return base+'e'+Number(e);
 }
 export function bankNumber(raw){let parts=String(raw).trim().split(/e/i);if(parts.length>2)throw Error('Erantzun baliogabea.');return numericInput(parts[0],parts.length===2?parts[1]:null)}
-export function fmt(x,axis=false){let d=D(x);if(d.isZero())return '0';
- let scientific=d.abs().gte('1e6')||d.abs().lt('.01')||d.decimalPlaces()>2;
- if(scientific&&(axis||d.sd()<=3||d.decimalPlaces()>2)){
-  let [m,e]=d.toExponential(2).split('e');return m.replace(/\.?0+$/,'').replace('.','{,}')+'\\times10^{'+Number(e)+'}';
+// Display only: keep precise stored answer and scoring untouched.
+function scientificDisplay(d){
+ return !d.isZero()&&(d.abs().gte('10000')||d.decimalPlaces()>2);
+}
+export function fmt(x,axis=false){
+ const d=D(x);if(d.isZero())return '0';
+ if(scientificDisplay(d)){
+  const [m,e]=d.toExponential(2).split('e');
+  return m.replace(/\.?0+$/,'').replace('.','{,}')+'\\times10^{'+Number(e)+'}';
  }
- return d.toDecimalPlaces(2).toFixed().replace('.', '{,}');
+ return d.toFixed().replace('.', '{,}');
+}
+// A rounded reference may differ from the actual value used for scoring.
+export function fmtReference(x){
+ const d=D(x),rounded=scientificDisplay(d)&&!d.eq(D(d.toExponential(2)));
+ return (rounded?'\\approx ':'')+fmt(d);
 }
 export function math(el,tex){if(window.katex)katex.render(tex,el,{throwOnError:false,trust:false});else el.textContent=tex}
 export function question(el,q){el.textContent=q.text; if(window.renderMathInElement)renderMathInElement(el,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})}

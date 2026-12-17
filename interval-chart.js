@@ -1,4 +1,4 @@
-import {D,fmt,math} from './game.js';
+import {D,fmt,fmtReference,math} from './game.js?v=28';
 // Compute a symmetric viewport in linear or log coordinates. Use the tighter
 // 80th percentile of correct answers as reference; wrong answers never expand it.
 export function viewport(answer,mode,rows){
@@ -12,7 +12,7 @@ export function viewport(answer,mode,rows){
 export function renderIntervals(el,result,rows,{compact=false}={}){
  if(!rows.length){let p=document.createElement('p');p.textContent='Ez dago erantzunik';el.append(p);return;}
  const view=viewport(result.answer,result.mode,rows);let note=document.createElement('p');note.className='chart-note';note.textContent=(view.log?'Eskala logaritmikoa':'Eskala lineala')+' · Leihoa erantzun zuzenaren inguruan · ← / →: tartetik kanpo';if(!compact)el.append(note);
- const axis=document.createElement('div');axis.className='chart-axis';for(const f of [-1,0,1]){let t=document.createElement('span');math(t,fmt(f===0?result.answer:(view.log?view.tick(f):view.tick(f).abs().lt('.01')?view.tick(f):view.tick(f).toDecimalPlaces(2)), f!==0&&view.log));axis.append(t)}el.append(axis);
+ const axis=document.createElement('div');axis.className='chart-axis';for(const f of [-1,0,1]){let t=document.createElement('span');math(t,f===0?fmtReference(result.answer):fmt(view.tick(f),view.log));axis.append(t)}el.append(axis);
  const legend=document.createElement('p');legend.className='chart-note';legend.textContent='Berdea: zuzena · Gorria: okerra · Horia: erantzun zuzena';if(!compact)el.append(legend);
  let outside=0;
  for(const r of rows.slice().sort((a,b)=>Number(b.correct)-Number(a.correct)||b.points-a.points)){

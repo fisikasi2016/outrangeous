@@ -1,0 +1,26 @@
+OUTRANGEOUS V2.8 — corrección acumulativa de V2.7
+
+1. Guarda una copia de tu repositorio.
+2. Sube los ocho archivos de la aplicación a la raíz del repositorio GitHub,
+   sustituyendo los anteriores (incluido interval-chart.js).
+3. Conserva firebase-config.js, database.rules.json y questions.json si los
+   tienes. No necesitas cambiar Firebase ni volver a importar el banco.
+4. Espera al despliegue. Abre profesor y alumno en V2.8, recarga sin caché
+   si fuera necesario y crea una partida nueva.
+
+Cambios:
+- Las soluciones, intervalos y ejes se muestran con hasta 4 cifras enteras
+  y 2 decimales. Se utiliza notación científica si se necesitan más cifras.
+  Si el valor de referencia mostrado se redondea se indica con ≈.
+  El valor real del banco se conserva para el cálculo de las puntuaciones.
+- En modo científico, el exponente 0 equivale al número normal; se admiten
+  valores como 1234,56 × 10^0, -50 × 10^0 y 0,5 × 10^0.
+  Cada límite puede tener su propio exponente, incluso 0 en uno y otro
+  exponente en el otro. Se mantiene la mantisa normalizada en exponentes
+  distintos de 0, y el límite de cuatro enteras y dos decimales.
+- Los exponentes vuelven a 0 al inicio de cada pregunta.
+- Se mantienen los 60 segundos, guía, teclas y banco Fermi.
+
+Verificaciones: sintaxis JS, referencias de HTML, pruebas locales de la lógica
+numérica y formato con un doble de Decimal y puntuación sin redondeo.
+No se ha probado esta versión en el Firebase real.
