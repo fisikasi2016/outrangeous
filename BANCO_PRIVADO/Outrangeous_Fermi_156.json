@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "fermi26_fisika_01",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat metroko luzera izango luke ikasgela baten horma luzeenak (m)?",
+    "answer": "8",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_fisika_02",
+    "category": "fisika",
+    "text": "Ikasle bat oinez doa 4 km/h-ko abiaduran. Zenbat metro egingo ditu 3 minutuan (m)?",
+    "answer": "200",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_fisika_03",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat litro aire dago ikasgela arrunt batean (L)?",
+    "answer": "1.44e5",
+    "mode": "log",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_fisika_04",
+    "category": "fisika",
+    "text": "Zenbat ur botila erdi litroko beharko lirateke etxeko bainuontzi bat betetzeko (botila kopurua)?",
+    "answer": "300",
+    "mode": "linear",
+    "unit": "botila"
+  },
+  {
+    "id": "fermi26_fisika_05",
+    "category": "fisika",
+    "text": "Bizikleta baten gurpilak 2 m inguruko zirkunferentzia du. Zenbat bira egingo ditu kilometro batean (bira kopurua)?",
+    "answer": "500",
+    "mode": "linear",
+    "unit": "bira"
+  },
+  {
+    "id": "fermi26_fisika_06",
+    "category": "fisika",
+    "text": "Zenbateko masa du 2 L ur dituen botila bateko urak (g)?",
+    "answer": "2000",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_fisika_07",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat metroko bidaia egiten du igogailuak beheko solairutik hamargarren solairura igotzean (m)?",
+    "answer": "30",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_fisika_08",
+    "category": "fisika",
+    "text": "Zenbat denbora behar du soinuak 340 m inguruko distantzia egiteko airean (s)?",
+    "answer": "1",
+    "mode": "linear",
+    "unit": "s"
+  },
+  {
+    "id": "fermi26_fisika_09",
+    "category": "fisika",
+    "text": "Zenbateko abiadura du 10 segundoan 50 metro egiten dituen lagun batek (km/h)?",
+    "answer": "18",
+    "mode": "linear",
+    "unit": "km/h"
+  },
+  {
+    "id": "fermi26_fisika_10",
+    "category": "fisika",
+    "text": "Zenbat milimetroko lodiera izango luke 500 orriko paper-pila batek, orri bakoitza 0,1 mm ingurukoa bada (mm)?",
+    "answer": "50",
+    "mode": "linear",
+    "unit": "mm"
+  },
+  {
+    "id": "fermi26_fisika_11",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat joule behar dira 20 L-ko ur-ontzia etxe bateko hirugarren solairura altxatzeko (J)?",
+    "answer": "1764",
+    "mode": "linear",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_fisika_12",
+    "category": "fisika",
+    "text": "Zenbateko energia zinetikoa du 1000 kg-ko auto batek 72 km/h-an (J)?",
+    "answer": "2e5",
+    "mode": "log",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_fisika_13",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat milisegundo behar ditu soinuak futbol-zelai baten luzera zeharkatzeko (ms)?",
+    "answer": "309",
+    "mode": "linear",
+    "unit": "ms"
+  },
+  {
+    "id": "fermi26_fisika_14",
+    "category": "fisika",
+    "text": "Zenbat joule behar dira litro bat ur 20 °C-tik 40 °C-ra berotzeko (J)?",
+    "answer": "8.4e4",
+    "mode": "log",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_fisika_15",
+    "category": "fisika",
+    "text": "Zenbat elektroi dira, gutxi gorabehera, coulomb bateko karga elektrikoa (elektroi kopurua)?",
+    "answer": "6.25e18",
+    "mode": "log",
+    "unit": "elektroi"
+  },
+  {
+    "id": "fermi26_fisika_16",
+    "category": "fisika",
+    "text": "Zenbat watt inguruko potentzia garatzen du 60 kg-ko pertsona batek 5 m-ko desnibela 10 segundoan igotzean (W)?",
+    "answer": "294",
+    "mode": "linear",
+    "unit": "W"
+  },
+  {
+    "id": "fermi26_fisika_17",
+    "category": "fisika",
+    "text": "Zenbat pascaleko presio hidrostatikoa eragiten du 10 m-ko ur-zutabeak (Pa)?",
+    "answer": "9.8e4",
+    "mode": "log",
+    "unit": "Pa"
+  },
+  {
+    "id": "fermi26_fisika_18",
+    "category": "fisika",
+    "text": "Zenbat ziklo egiten ditu 50 Hz-eko uhin batek minutu batean (ziklo kopurua)?",
+    "answer": "3000",
+    "mode": "linear",
+    "unit": "ziklo"
+  },
+  {
+    "id": "fermi26_fisika_19",
+    "category": "fisika",
+    "text": "Zenbat energia du 0,5 kg-ko pilotak 20 m/s-ko abiaduran (J)?",
+    "answer": "100",
+    "mode": "linear",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_fisika_20",
+    "category": "fisika",
+    "text": "Zenbat denbora beharko luke 100 W-ko potentzia ematen duen gailu batek 10 000 J energia emateko (s)?",
+    "answer": "100",
+    "mode": "linear",
+    "unit": "s"
+  },
+  {
+    "id": "fermi26_fisika_21",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat metro egiteko gai da oinez dabilen ikasle bat 10 minututan (m)?",
+    "answer": "700",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_fisika_22",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat gramo izango luke ikasgelako 1 cm × 1 cm × 1 cm-ko altzairuzko kubo txiki batek (g)?",
+    "answer": "8",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_fisika_23",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat litro ur sartuko lirateke kubo formako ikasgelako zakarrontzi batean, alde bakoitza erdi metro ingurukoa bada (L)?",
+    "answer": "125",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_fisika_24",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat joule behar dira ikasgelako ate arrunt bat irekitzean, atea metro erdi inguruko bidean 20 N inguruko indar eraginkorrarekin bultzatzen bada (J)?",
+    "answer": "10",
+    "mode": "linear",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_fisika_25",
+    "category": "fisika",
+    "text": "Zenbat fotoi inguru dira 1 J argi ikusgaitan, fotoi baten energia 4·10⁻¹⁹ J ingurukoa dela hartuta (fotoi kopurua)?",
+    "answer": "2.5e18",
+    "mode": "log",
+    "unit": "fotoi"
+  },
+  {
+    "id": "fermi26_fisika_26",
+    "category": "fisika",
+    "text": "Gutxi gorabehera, zenbat ur kilogramo altxa litzake 100 W-ko ponpa ideal batek metro bateko altuerara minutu batean (kg)?",
+    "answer": "612.24",
+    "mode": "linear",
+    "unit": "kg"
+  },
+  {
+    "id": "fermi26_kimika_01",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat gramo ur dago litro erdiko ur-botila batean, ontziaren masa kontuan hartu gabe (g)?",
+    "answer": "500",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_02",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat litro ur sartzen dira 100 ur-tantatan (L)?",
+    "answer": "5e-3",
+    "mode": "log",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_kimika_03",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat gramo ditu azukrez betetako koilaratxo batek (g)?",
+    "answer": "4",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_04",
+    "category": "kimika",
+    "text": "Zenbat gramo ur daude izotz bihurtutako 250 mL uretan (g)?",
+    "answer": "250",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_05",
+    "category": "kimika",
+    "text": "Zenbat mililitro azido azetiko daude 500 mL-ko bolumenaren % 4 azido azetikoa duen ozpin-eredu batean (mL)?",
+    "answer": "20",
+    "mode": "linear",
+    "unit": "mL"
+  },
+  {
+    "id": "fermi26_kimika_06",
+    "category": "kimika",
+    "text": "Zenbat gramo izango du 100 cm³-ko aluminio zati batek, dentsitatea 3 g/cm³ ingurukoa bada (g)?",
+    "answer": "300",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_07",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat kilogramo aire dago 50 m³-ko gela batean giro-baldintzetan (kg)?",
+    "answer": "60",
+    "mode": "linear",
+    "unit": "kg"
+  },
+  {
+    "id": "fermi26_kimika_08",
+    "category": "kimika",
+    "text": "Zenbat gramo gatz geratuko dira 500 g-ko % 10eko gatz-disoluzio bateko ura erabat lurruntzen bada (g)?",
+    "answer": "50",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_09",
+    "category": "kimika",
+    "text": "Zenbat tanta ur dira, gutxi gorabehera, 10 mL, tanta bat 0,05 mL ingurukoa dela hartuta (tanta kopurua)?",
+    "answer": "200",
+    "mode": "linear",
+    "unit": "tanta"
+  },
+  {
+    "id": "fermi26_kimika_10",
+    "category": "kimika",
+    "text": "Zenbat gramo bikarbonato behar dira 8 L-ko disoluzioa prestatzeko, litroko 5 g erabili behar badira (g)?",
+    "answer": "40",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_11",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat mol ur daude ohiko 250 mL-ko edalontzi bat urez betetzean (mol)?",
+    "answer": "13.89",
+    "mode": "linear",
+    "unit": "mol"
+  },
+  {
+    "id": "fermi26_kimika_12",
+    "category": "kimika",
+    "text": "Zenbat ur-molekula daude 18 g inguruko ur-lagin batean (molekula kopurua)?",
+    "answer": "6.02e23",
+    "mode": "log",
+    "unit": "molekula"
+  },
+  {
+    "id": "fermi26_kimika_13",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat gramo aire dago 2 L-ko botila batean giro-baldintzetan (g)?",
+    "answer": "2.4",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_14",
+    "category": "kimika",
+    "text": "Zenbat mol gas daude giro-baldintzetan 120 L inguruko bolumenean (mol)?",
+    "answer": "5",
+    "mode": "linear",
+    "unit": "mol"
+  },
+  {
+    "id": "fermi26_kimika_15",
+    "category": "kimika",
+    "text": "Zenbat gramo solutu behar dira 0,5 M-ko 2 L NaCl disoluzio prestatzeko (g)?",
+    "answer": "58.44",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_16",
+    "category": "kimika",
+    "text": "Zenbatekoa da H₃O⁺ ioien kontzentrazioa pH 3 duen disoluzioan (mol/L)?",
+    "answer": "1e-3",
+    "mode": "log",
+    "unit": "mol/L"
+  },
+  {
+    "id": "fermi26_kimika_17",
+    "category": "kimika",
+    "text": "Zenbat aldiz handiagoa da H₃O⁺ kontzentrazioa pH 2-ko disoluzioan pH 5-ekoan baino (aldiz)?",
+    "answer": "1000",
+    "mode": "log",
+    "unit": "aldiz"
+  },
+  {
+    "id": "fermi26_kimika_18",
+    "category": "kimika",
+    "text": "Zenbat karbono-atomo daude 1 g karbonotan (atomo kopurua)?",
+    "answer": "5.02e22",
+    "mode": "log",
+    "unit": "atomo"
+  },
+  {
+    "id": "fermi26_kimika_19",
+    "category": "kimika",
+    "text": "Zenbat gramo CO₂ sor daitezke 12 g karbono puru guztiz erretzen badira (g)?",
+    "answer": "44",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_20",
+    "category": "kimika",
+    "text": "Zenbat molekula daude ur-tanta batean, tanta 0,05 g ingurukoa bada (molekula kopurua)?",
+    "answer": "1.67e21",
+    "mode": "log",
+    "unit": "molekula"
+  },
+  {
+    "id": "fermi26_kimika_21",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat gatz gramo egongo lirateke igerilekuko ontzi bete itsas uretan, ontziak 10 L baditu eta itsas uraren gazitasuna % 3,5 ingurukoa bada (g)?",
+    "answer": "350",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_22",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat tanta behar dira ohiko 200 mL-ko edalontzi bat urez betetzeko (tanta kopurua)?",
+    "answer": "4000",
+    "mode": "log",
+    "unit": "tanta"
+  },
+  {
+    "id": "fermi26_kimika_23",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat gramo aire dago 5 L-ko ontzi huts batean giro-baldintzetan (g)?",
+    "answer": "6",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_kimika_24",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat molekula dago 1 L aireko lagin batean giro-baldintzetan (molekula kopurua)?",
+    "answer": "2.51e22",
+    "mode": "log",
+    "unit": "molekula"
+  },
+  {
+    "id": "fermi26_kimika_25",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat hidrogeno-atomo daude 1 g uretan (atomo kopurua)?",
+    "answer": "6.69e22",
+    "mode": "log",
+    "unit": "atomo"
+  },
+  {
+    "id": "fermi26_kimika_26",
+    "category": "kimika",
+    "text": "Gutxi gorabehera, zenbat mol aire dago 50 m³-ko ikasgelan giro-baldintzetan (mol)?",
+    "answer": "2083.33",
+    "mode": "log",
+    "unit": "mol"
+  },
+  {
+    "id": "fermi26_biologia_01",
+    "category": "biologia",
+    "text": "Pertsona baten bihotzak minutuko 75 taupada egiten baditu, zenbat taupada egingo ditu egun batean (taupada kopurua)?",
+    "answer": "108000",
+    "mode": "linear",
+    "unit": "taupada"
+  },
+  {
+    "id": "fermi26_biologia_02",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat arnasketa egiten ditu pertsona batek 8 orduko loaldi batean (arnasketa kopurua)?",
+    "answer": "7200",
+    "mode": "linear",
+    "unit": "arnasketa"
+  },
+  {
+    "id": "fermi26_biologia_03",
+    "category": "biologia",
+    "text": "Zenbat zentimetro haziko litzateke ilea urte batean, hilean 1 cm inguruko abiaduran haziko balitz (cm)?",
+    "answer": "12",
+    "mode": "linear",
+    "unit": "cm"
+  },
+  {
+    "id": "fermi26_biologia_04",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat belar-orri kabitzen dira 1 m²-ko belardi-ereduan, belar-orri bakoitzaren oinarriak 1 cm² hartzen badu (orri kopurua)?",
+    "answer": "10000",
+    "mode": "log",
+    "unit": "orri"
+  },
+  {
+    "id": "fermi26_biologia_05",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat sagar dago 5 kg-ko sagar-poltsa batean (sagar kopurua)?",
+    "answer": "33",
+    "mode": "linear",
+    "unit": "sagar"
+  },
+  {
+    "id": "fermi26_biologia_06",
+    "category": "biologia",
+    "text": "Zenbat gramo ur daude 150 g-ko fruta batean, masaren % 80 ura bada (g)?",
+    "answer": "120",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_biologia_07",
+    "category": "biologia",
+    "text": "Zenbat segundo egingo ditu lo urte batean egunero 8 ordu lo egiten duen pertsona batek (s)?",
+    "answer": "1.05e7",
+    "mode": "log",
+    "unit": "s"
+  },
+  {
+    "id": "fermi26_biologia_08",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat gramo masakoak izan daitezke 100 sagar-hazi, hazi bakoitza 0,05 g ingurukoa bada (g)?",
+    "answer": "5",
+    "mode": "linear",
+    "unit": "g"
+  },
+  {
+    "id": "fermi26_biologia_09",
+    "category": "biologia",
+    "text": "Zenbat hazitik aterako lirateke landareak 200 hazi ereinda eta horien % 75 ernetzen bada (landare kopurua)?",
+    "answer": "150",
+    "mode": "linear",
+    "unit": "landare"
+  },
+  {
+    "id": "fermi26_biologia_10",
+    "category": "biologia",
+    "text": "Zenbat hosto ditu 20 adarreko zuhaitz-eredu batek, adar bakoitzean 50 hosto inguru badaude (hosto kopurua)?",
+    "answer": "1000",
+    "mode": "linear",
+    "unit": "hosto"
+  },
+  {
+    "id": "fermi26_biologia_11",
+    "category": "biologia",
+    "text": "Zenbat bakterio egongo lirateke 10 zatiketa bikoizleren ondoren, hasieran bakterio bakarra balego (bakterio kopurua)?",
+    "answer": "1024",
+    "mode": "log",
+    "unit": "bakterio"
+  },
+  {
+    "id": "fermi26_biologia_12",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat zelula kabitzen dira ile baten zabaleran, ileak 80 µm eta zelulak 10 µm inguruko diametroa dutela hartuta (zelula kopurua)?",
+    "answer": "8",
+    "mode": "linear",
+    "unit": "zelula"
+  },
+  {
+    "id": "fermi26_biologia_13",
+    "category": "biologia",
+    "text": "Zenbat bakterio kabitzen dira 1 mm-ko lerro batean, bakoitza 1 µm luze dela hartuta (bakterio kopurua)?",
+    "answer": "1000",
+    "mode": "log",
+    "unit": "bakterio"
+  },
+  {
+    "id": "fermi26_biologia_14",
+    "category": "biologia",
+    "text": "Zenbat litro odol ponpatuko lituzke bihotzak ordu batean, minutuko 5 L ponpatuz gero (L)?",
+    "answer": "300",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_biologia_15",
+    "category": "biologia",
+    "text": "Zenbat litro aire sartuko lirateke biriketara egun batean, arnasketa bakoitzean 0,5 L eta minutuko 15 arnasketa eginez gero (L)?",
+    "answer": "10800",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_biologia_16",
+    "category": "biologia",
+    "text": "Zenbat zelula izango lituzke 1 mm³-ko ehun-ereduak, zelula bakoitza 10 µm-ko aldea duen kuboa bada eta hutsunerik ez badago (zelula kopurua)?",
+    "answer": "1e6",
+    "mode": "log",
+    "unit": "zelula"
+  },
+  {
+    "id": "fermi26_biologia_17",
+    "category": "biologia",
+    "text": "Zenbat metroko luzera izango luke 1000 zeluletako DNAk luzatuta, zelula bakoitzeko 2 m direla hartuta (m)?",
+    "answer": "2000",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_biologia_18",
+    "category": "biologia",
+    "text": "100 mikroorganismoko populazioak orduro bikoizten du kopurua. Zenbat egongo dira 8 orduren buruan (mikroorganismo kopurua)?",
+    "answer": "25600",
+    "mode": "log",
+    "unit": "mikroorganismo"
+  },
+  {
+    "id": "fermi26_biologia_19",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat zelula kabituko lirateke azukre-koxkor baten bolumenaren antzeko 1 cm³-ko ehun batean, zelula bakoitza 10 µm-ko aldea duen kuboa dela hartuta (zelula kopurua)?",
+    "answer": "1e9",
+    "mode": "log",
+    "unit": "zelula"
+  },
+  {
+    "id": "fermi26_biologia_20",
+    "category": "biologia",
+    "text": "Zelula baten diametroa 20 µm bada, zenbat aldiz handiagoa da haren diametroa 20 nm-ko partikula batena baino (aldiz)?",
+    "answer": "1000",
+    "mode": "log",
+    "unit": "aldiz"
+  },
+  {
+    "id": "fermi26_biologia_21",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat aldiz taupatzen du bihotzak 50 minutuko eskola batean atsedenaldiko erritmoan (taupada kopurua)?",
+    "answer": "3750",
+    "mode": "linear",
+    "unit": "taupada"
+  },
+  {
+    "id": "fermi26_biologia_22",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat zentimetro luzatuko litzateke azazkal bat hiru hilabetean (cm)?",
+    "answer": "0.9",
+    "mode": "linear",
+    "unit": "cm"
+  },
+  {
+    "id": "fermi26_biologia_23",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat urrats behar dira 1 km oinez egiteko (urrats kopurua)?",
+    "answer": "1429",
+    "mode": "linear",
+    "unit": "urrats"
+  },
+  {
+    "id": "fermi26_biologia_24",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat globulu gorri daude 1 mL odolean, µL bakoitzean 5 milioi inguru badaude (globulu gorri kopurua)?",
+    "answer": "5e9",
+    "mode": "log",
+    "unit": "globulu gorri"
+  },
+  {
+    "id": "fermi26_biologia_25",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat bakterio kabituko lirateke 1 mm²-ko sare lau batean, bakterio bakoitza 1 µm-ko aldea duen laukia dela suposatuz (bakterio kopurua)?",
+    "answer": "1e6",
+    "mode": "log",
+    "unit": "bakterio"
+  },
+  {
+    "id": "fermi26_biologia_26",
+    "category": "biologia",
+    "text": "Gutxi gorabehera, zenbat litro odol ponpatzen ditu bihotzak egun batean, atsedenaldiko 5 L/min-ko erreferentzia erabilita (L)?",
+    "answer": "7200",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_kultura_01",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat orrialde izango lituzke 1 m-ko altuera duen paper-orri pila trinko batek (orri kopurua)?",
+    "answer": "10000",
+    "mode": "log",
+    "unit": "orri"
+  },
+  {
+    "id": "fermi26_kultura_02",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat aulki kabituko lirateke 10 m × 10 m-ko areto batean, pasabideak barne (aulki kopurua)?",
+    "answer": "100",
+    "mode": "linear",
+    "unit": "aulki"
+  },
+  {
+    "id": "fermi26_kultura_03",
+    "category": "kultura",
+    "text": "Zenbat minutu irauten dute 12 abestik, abesti bakoitza 3 minutu ingurukoa bada (min)?",
+    "answer": "36",
+    "mode": "linear",
+    "unit": "min"
+  },
+  {
+    "id": "fermi26_kultura_04",
+    "category": "kultura",
+    "text": "Zenbat liburu sar daitezke 2 m-ko apal batean, liburu bakoitzak 3 cm inguruko lodiera badu (liburu kopurua)?",
+    "answer": "66",
+    "mode": "linear",
+    "unit": "liburu"
+  },
+  {
+    "id": "fermi26_kultura_05",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat liburu egoki daitezke metro bateko altuera eta metro bateko lau apal dituen liburutegi txiki batean (liburu kopurua)?",
+    "answer": "133",
+    "mode": "linear",
+    "unit": "liburu"
+  },
+  {
+    "id": "fermi26_kultura_06",
+    "category": "kultura",
+    "text": "Zenbat hitz idatziko lituzke 25 ikasleko talde batek, bakoitzak 150 hitzeko testu bat idatzita (hitz kopurua)?",
+    "answer": "3750",
+    "mode": "linear",
+    "unit": "hitz"
+  },
+  {
+    "id": "fermi26_kultura_07",
+    "category": "kultura",
+    "text": "Zenbat sarrera salduko lirateke 200 eserlekuko zinema batean, egunero bost saio bete egingo balira (sarrera kopurua)?",
+    "answer": "1000",
+    "mode": "linear",
+    "unit": "sarrera"
+  },
+  {
+    "id": "fermi26_kultura_08",
+    "category": "kultura",
+    "text": "Zenbat egun behar dira 300 orriko liburu bat irakurtzeko, egunero 20 orri irakurrita (egun)?",
+    "answer": "15",
+    "mode": "linear",
+    "unit": "egun"
+  },
+  {
+    "id": "fermi26_kultura_09",
+    "category": "kultura",
+    "text": "Zenbat ordu dira egunero 15 minutuz musika entzunda urte oso batean (h)?",
+    "answer": "91.25",
+    "mode": "linear",
+    "unit": "h"
+  },
+  {
+    "id": "fermi26_kultura_10",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat hitz ditu eskuz betetako A4 orri arrunt batek (hitz kopurua)?",
+    "answer": "250",
+    "mode": "linear",
+    "unit": "hitz"
+  },
+  {
+    "id": "fermi26_kultura_11",
+    "category": "kultura",
+    "text": "Zenbat hitz ahoskatzen dira 10 minutuko hitzaldi batean, minutuko 130 hitz inguruko erritmoan (hitz kopurua)?",
+    "answer": "1300",
+    "mode": "linear",
+    "unit": "hitz"
+  },
+  {
+    "id": "fermi26_kultura_12",
+    "category": "kultura",
+    "text": "Zenbat karaktere ditu 250 orriko liburu-eredu batek, orriko 2000 karaktere baditu (karaktere kopurua)?",
+    "answer": "5e5",
+    "mode": "log",
+    "unit": "karaktere"
+  },
+  {
+    "id": "fermi26_kultura_13",
+    "category": "kultura",
+    "text": "Zenbat segundo ditu 80 urteko bizitza batek, bisurteak kontuan hartu gabe (s)?",
+    "answer": "2.52e9",
+    "mode": "log",
+    "unit": "s"
+  },
+  {
+    "id": "fermi26_kultura_14",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat 1 MB-ko argazki inprimatu edo gorde litezke 32 GB-ko memoria-txartel batean (argazki kopurua)?",
+    "answer": "32000",
+    "mode": "linear",
+    "unit": "argazki"
+  },
+  {
+    "id": "fermi26_kultura_15",
+    "category": "kultura",
+    "text": "Zenbat ordu bideo ikusiko lirateke urte batean, eguneko 90 minutu ikusita (h)?",
+    "answer": "547.5",
+    "mode": "linear",
+    "unit": "h"
+  },
+  {
+    "id": "fermi26_kultura_16",
+    "category": "kultura",
+    "text": "Zenbat euro bilduko lituzke 1000 sarrerako kontzertu batek, sarrera bakoitza 25 € kostatuz gero (euro)?",
+    "answer": "25000",
+    "mode": "linear",
+    "unit": "euro"
+  },
+  {
+    "id": "fermi26_kultura_17",
+    "category": "kultura",
+    "text": "Zenbat pixel ditu 1920 × 1080 pixeleko irudi batek (pixel kopurua)?",
+    "answer": "2073600",
+    "mode": "log",
+    "unit": "pixel"
+  },
+  {
+    "id": "fermi26_kultura_18",
+    "category": "kultura",
+    "text": "Zenbat orrialde inprimatuko lituzke 500 ikasleko ikastetxe batek, ikasleko asteko 20 orri eta 35 aste kontuan hartuta (orri kopurua)?",
+    "answer": "350000",
+    "mode": "log",
+    "unit": "orri"
+  },
+  {
+    "id": "fermi26_kultura_19",
+    "category": "kultura",
+    "text": "10 minutuko bideoa 30 fotograma segundoko abiaduran grabatu da. Zenbat fotograma ditu (fotograma kopurua)?",
+    "answer": "18000",
+    "mode": "linear",
+    "unit": "fotograma"
+  },
+  {
+    "id": "fermi26_kultura_20",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat hitz idazten ditu urte batean egunero orri erdiko egunerokoa idazten duen pertsona batek (hitz kopurua)?",
+    "answer": "45625",
+    "mode": "linear",
+    "unit": "hitz"
+  },
+  {
+    "id": "fermi26_kultura_21",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat hitz izan ditzake 200 orriko gazteentzako eleberri batek (hitz kopurua)?",
+    "answer": "50000",
+    "mode": "log",
+    "unit": "hitz"
+  },
+  {
+    "id": "fermi26_kultura_22",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat abesti entzun daitezke bi orduko musika-saio batean (abesti kopurua)?",
+    "answer": "40",
+    "mode": "linear",
+    "unit": "abesti"
+  },
+  {
+    "id": "fermi26_kultura_23",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat mahai beharko lirateke 100 laguneko jai batean, mahai arruntetan eserita egoteko (mahai kopurua)?",
+    "answer": "17",
+    "mode": "linear",
+    "unit": "mahai"
+  },
+  {
+    "id": "fermi26_kultura_24",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat hitz irakur daitezke 2 ordutan irakurketa-erritmo arruntean (hitz kopurua)?",
+    "answer": "30000",
+    "mode": "linear",
+    "unit": "hitz"
+  },
+  {
+    "id": "fermi26_kultura_25",
+    "category": "kultura",
+    "text": "Gutxi gorabehera, zenbat ordu behar dira 1000 abestiko zerrenda bat osorik entzuteko (h)?",
+    "answer": "58.33",
+    "mode": "linear",
+    "unit": "h"
+  },
+  {
+    "id": "fermi26_kultura_26",
+    "category": "kultura",
+    "text": "Zenbat karaktere inguru idatziko lituzke urtean egunero orrialde osoko egunerokoa idazten duen pertsona batek (karaktere kopurua)?",
+    "answer": "730000",
+    "mode": "log",
+    "unit": "karaktere"
+  },
+  {
+    "id": "fermi26_geografia_01",
+    "category": "geografia",
+    "text": "Mapa batean 1 cm-k 10 km adierazten ditu. Zenbat kilometro dira mapako 8 cm (km)?",
+    "answer": "80",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "fermi26_geografia_02",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat metroko luzera egin dezake pertsona batek oinez ordubetean (m)?",
+    "answer": "4000",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_geografia_03",
+    "category": "geografia",
+    "text": "Zenbat metro koadro ditu 100 m × 100 m-ko lursailak (m²)?",
+    "answer": "10000",
+    "mode": "linear",
+    "unit": "m²"
+  },
+  {
+    "id": "fermi26_geografia_04",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat etxebizitza ditu 10 solairuko eraikin batek (etxebizitza kopurua)?",
+    "answer": "40",
+    "mode": "linear",
+    "unit": "etxebizitza"
+  },
+  {
+    "id": "fermi26_geografia_05",
+    "category": "geografia",
+    "text": "Zenbat metro igo ditu mendizale batek, orduko 300 m-ko desnibela 4 orduz eginda (m)?",
+    "answer": "1200",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_geografia_06",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat denbora behar da 100 km autoz egiteko errepide arrunt batean (min)?",
+    "answer": "75",
+    "mode": "linear",
+    "unit": "min"
+  },
+  {
+    "id": "fermi26_geografia_07",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat metro koadro ditu 500 m luze eta 50 m zabal den hondartza batek (m²)?",
+    "answer": "25000",
+    "mode": "linear",
+    "unit": "m²"
+  },
+  {
+    "id": "fermi26_geografia_08",
+    "category": "geografia",
+    "text": "Zenbat pertsona bizi dira 4 km²-ko hiri-eremu batean, km² bakoitzeko 2000 biztanle badaude (biztanle kopurua)?",
+    "answer": "8000",
+    "mode": "linear",
+    "unit": "biztanle"
+  },
+  {
+    "id": "fermi26_geografia_09",
+    "category": "geografia",
+    "text": "Zenbat ordu behar dira 150 km-ko ibilbide bat bizikletaz egiteko, batez beste 25 km/h-an (h)?",
+    "answer": "6",
+    "mode": "linear",
+    "unit": "h"
+  },
+  {
+    "id": "fermi26_geografia_10",
+    "category": "geografia",
+    "text": "Zenbat litro ur eroriko dira 10 m²-ko lorategi batean 5 mm euri egiten badu (L)?",
+    "answer": "50",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_geografia_11",
+    "category": "geografia",
+    "text": "Zenbat kilometro ditu Lurraren zirkunferentziak, erradioa 6400 km ingurukoa bada (km)?",
+    "answer": "40212",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "fermi26_geografia_12",
+    "category": "geografia",
+    "text": "Zenbat kilometro koadro ditu Lurraren gainazalak, Lurra 6400 km-ko erradioko esfera dela hartuta (km²)?",
+    "answer": "5.15e8",
+    "mode": "log",
+    "unit": "km²"
+  },
+  {
+    "id": "fermi26_geografia_13",
+    "category": "geografia",
+    "text": "Zenbat litro euri eroriko dira 1 km²-ko auzo batean, 10 mm euri egiten badu (L)?",
+    "answer": "1e7",
+    "mode": "log",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_geografia_14",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat zuhaitz landa litezke hektarea batean zuhaitzen artean 5 m-ko tartea utzita (zuhaitz kopurua)?",
+    "answer": "400",
+    "mode": "linear",
+    "unit": "zuhaitz"
+  },
+  {
+    "id": "fermi26_geografia_15",
+    "category": "geografia",
+    "text": "Zenbat kilometro egiten ditu ekuatorean dagoen puntu batek Lurraren biraketaren ondorioz ordu batean, zirkunferentzia 40 000 km dela hartuta (km)?",
+    "answer": "1666.67",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "fermi26_geografia_16",
+    "category": "geografia",
+    "text": "Zenbat litro ur ditu 100 m × 20 m × 2 m-ko urmael-eredu batek (L)?",
+    "answer": "4e6",
+    "mode": "log",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_geografia_17",
+    "category": "geografia",
+    "text": "Zenbat pertsona sar litezke 1 km²-ko eremu batean, pertsona bakoitzak 2 m² behar baditu (pertsona kopurua)?",
+    "answer": "5e5",
+    "mode": "log",
+    "unit": "pertsona"
+  },
+  {
+    "id": "fermi26_geografia_18",
+    "category": "geografia",
+    "text": "Zenbat metro koadro izango lituzke 1 milioi biztanleko hiri batek, biztanleko 100 m² hartuta (m²)?",
+    "answer": "1e8",
+    "mode": "log",
+    "unit": "m²"
+  },
+  {
+    "id": "fermi26_geografia_19",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat egun beharko lirateke Lurraren inguruko 40 000 km-ko bidaia oinez egiteko, eguneko 20 km eginez (egun)?",
+    "answer": "2000",
+    "mode": "linear",
+    "unit": "egun"
+  },
+  {
+    "id": "fermi26_geografia_20",
+    "category": "geografia",
+    "text": "Zenbat metro kubiko ur garraiatuko lituzke ibai batek egun batean, segundoko 20 m³-ko emaria badu (m³)?",
+    "answer": "1728000",
+    "mode": "log",
+    "unit": "m³"
+  },
+  {
+    "id": "fermi26_geografia_21",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat futbol zelai sartuko lirateke kilometro koadro batean (zelai kopurua)?",
+    "answer": "143",
+    "mode": "linear",
+    "unit": "zelai"
+  },
+  {
+    "id": "fermi26_geografia_22",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat metro izan ditzake 1 km²-ko auzo karratu baten perimetroak (m)?",
+    "answer": "4000",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_geografia_23",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat litro ur erori dira 100 m²-ko teilatu batean 2 cm inguruko euri-geruza pilatu bada (L)?",
+    "answer": "2000",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_geografia_24",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat biztanle biziko lirateke 10 auzo berdineko hiri batean, auzo bakoitza 1 km²-koa eta 5000 biztanle/km²-ko dentsitatekoa bada (biztanle kopurua)?",
+    "answer": "50000",
+    "mode": "linear",
+    "unit": "biztanle"
+  },
+  {
+    "id": "fermi26_geografia_25",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat ur-litro eroriko lirateke 100 km²-ko lurralde batean 1 cm euri eginda (L)?",
+    "answer": "1e9",
+    "mode": "log",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_geografia_26",
+    "category": "geografia",
+    "text": "Gutxi gorabehera, zenbat autobus bidaia beharko lirateke 30 000 pertsona mugitzeko, autobuseko 50 eserleku erabiltzen badira (bidaia kopurua)?",
+    "answer": "600",
+    "mode": "linear",
+    "unit": "bidaia"
+  },
+  {
+    "id": "fermi26_kirolak_01",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat saskibaloi sar litezke 1 m³-ko kutxa batean (baloi kopurua)?",
+    "answer": "64",
+    "mode": "linear",
+    "unit": "baloi"
+  },
+  {
+    "id": "fermi26_kirolak_02",
+    "category": "kirolak",
+    "text": "Zenbat metro egiten ditu 400 m-ko pistari 12 bira ematen dizkion korrikalariak (m)?",
+    "answer": "4800",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_kirolak_03",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat minutu beharko lituzke ikasle batek 2 km korrika egiteko (min)?",
+    "answer": "12",
+    "mode": "linear",
+    "unit": "min"
+  },
+  {
+    "id": "fermi26_kirolak_04",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat metro egin ditzake ikasle batek minutu batean korrika (m)?",
+    "answer": "150",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_kirolak_05",
+    "category": "kirolak",
+    "text": "Zenbat minutu jokatzen ditu 8 jokalariko saskibaloi taldeko jokalari bakoitzak batez beste, 40 minutuko partidan 5 jokalari kantxan badaude (min)?",
+    "answer": "25",
+    "mode": "linear",
+    "unit": "min"
+  },
+  {
+    "id": "fermi26_kirolak_06",
+    "category": "kirolak",
+    "text": "Zenbat metro ditu 100 m × 60 m-ko futbol zelai-ereduaren perimetroak (m)?",
+    "answer": "320",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_kirolak_07",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat zelai-luzera egin behar dira 1 km korrika egiteko futbol zelai batean (luzera kopurua)?",
+    "answer": "10",
+    "mode": "linear",
+    "unit": "luzera"
+  },
+  {
+    "id": "fermi26_kirolak_08",
+    "category": "kirolak",
+    "text": "Zenbat metro egiten ditu 25 m-ko igerilekuan 40 luzera egiten dituen igerilariak (m)?",
+    "answer": "1000",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_kirolak_09",
+    "category": "kirolak",
+    "text": "Zenbat jauzi egingo ditu soka-jauzian 5 minutuz aritzen den ikasle batek, segundoko 2 jauzi eginez gero (jauzi kopurua)?",
+    "answer": "600",
+    "mode": "linear",
+    "unit": "jauzi"
+  },
+  {
+    "id": "fermi26_kirolak_10",
+    "category": "kirolak",
+    "text": "Zenbat litro ur beharko lituzke 15 jokalariko talde batek, jokalari bakoitzak litro erdi badarama (L)?",
+    "answer": "7.5",
+    "mode": "linear",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_kirolak_11",
+    "category": "kirolak",
+    "text": "Zenbateko batez besteko abiadura du 100 m 10 segundoan egiten dituen esprinter batek (km/h)?",
+    "answer": "36",
+    "mode": "linear",
+    "unit": "km/h"
+  },
+  {
+    "id": "fermi26_kirolak_12",
+    "category": "kirolak",
+    "text": "Zenbat kilometroko distantzia egiten du 90 minutu jokatzen dituen futbolari batek, batez beste 6 km/h-ko abiadura baliokidea badu (km)?",
+    "answer": "9",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "fermi26_kirolak_13",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat ordu behar dira maratoi bat egiteko korrikalari afizionatu baten erritmoa 10 km/h ingurukoa bada (h)?",
+    "answer": "4.22",
+    "mode": "linear",
+    "unit": "h"
+  },
+  {
+    "id": "fermi26_kirolak_14",
+    "category": "kirolak",
+    "text": "Zenbat bira ematen ditu bizikleta-gurpil batek 100 km-ko ibilbidean, bira bakoitzean 2 m aurreratuz (bira kopurua)?",
+    "answer": "50000",
+    "mode": "log",
+    "unit": "bira"
+  },
+  {
+    "id": "fermi26_kirolak_15",
+    "category": "kirolak",
+    "text": "Zenbat joule inguruko energia zinetikoa du 0,6 kg-ko saskibaloi batek 10 m/s-ko abiaduran (J)?",
+    "answer": "30",
+    "mode": "linear",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_kirolak_16",
+    "category": "kirolak",
+    "text": "Zenbat joule inguruko energia potentzial irabazten du 70 kg-ko kirolariak 0,5 m altxatzen bada (J)?",
+    "answer": "343",
+    "mode": "linear",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_kirolak_17",
+    "category": "kirolak",
+    "text": "Zenbat litro ur ditu 50 m × 25 m × 2 m-ko igerileku-ereduak (L)?",
+    "answer": "2.5e6",
+    "mode": "log",
+    "unit": "L"
+  },
+  {
+    "id": "fermi26_kirolak_18",
+    "category": "kirolak",
+    "text": "Zenbat segundo irauten dute saskibaloiko 24 segundoko 100 posesioek guztira (s)?",
+    "answer": "2400",
+    "mode": "linear",
+    "unit": "s"
+  },
+  {
+    "id": "fermi26_kirolak_19",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat aldiz bote egin dezake saskibaloi-jokalari batek entrenamendu batean, 30 minutuz botea lantzen badu (bote kopurua)?",
+    "answer": "2700",
+    "mode": "linear",
+    "unit": "bote"
+  },
+  {
+    "id": "fermi26_kirolak_20",
+    "category": "kirolak",
+    "text": "Zenbat metro egingo lituzke 200 W-ko potentzia mekaniko konstantea ematen duen txirrindulari batek 20 N-eko erresistentzia baliokidearen aurka 10 segundoan, eredu ideal batean (m)?",
+    "answer": "100",
+    "mode": "linear",
+    "unit": "m"
+  },
+  {
+    "id": "fermi26_kirolak_21",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat pauso egingo ditu korrikalari batek 400 m-ko pista biribiltzean (pauso kopurua)?",
+    "answer": "400",
+    "mode": "linear",
+    "unit": "pauso"
+  },
+  {
+    "id": "fermi26_kirolak_22",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat baloi-punpa egingo ditu saskibaloi-jokalari batek 30 segundoz etengabe botea eginda (bote kopurua)?",
+    "answer": "60",
+    "mode": "linear",
+    "unit": "bote"
+  },
+  {
+    "id": "fermi26_kirolak_23",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat kilometro egin ditzake igerilari afizionatu batek 30 minutuz igeri eginez (km)?",
+    "answer": "1",
+    "mode": "linear",
+    "unit": "km"
+  },
+  {
+    "id": "fermi26_kirolak_24",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat energia mekaniko egin behar da 75 kg-ko txirrindularia eta 10 kg-ko bizikleta 500 m-ko desnibela igotzeko (J)?",
+    "answer": "4.17e5",
+    "mode": "log",
+    "unit": "J"
+  },
+  {
+    "id": "fermi26_kirolak_25",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat segundo behar ditu 25 m/s-ko hasierako abiaduraz jaurtitako baloi batek 20 m egiteko, abiadura konstantea dela suposatuz (s)?",
+    "answer": "0.8",
+    "mode": "linear",
+    "unit": "s"
+  },
+  {
+    "id": "fermi26_kirolak_26",
+    "category": "kirolak",
+    "text": "Gutxi gorabehera, zenbat kilometro egingo lituzke futbol talde oso batek partida batean, 10 zelaiko jokalari bakoitzak 10 km inguru egingo balitu eta atezaina alde batera utzita (km)?",
+    "answer": "100",
+    "mode": "linear",
+    "unit": "km"
+  }
+]

@@ -1,0 +1,18 @@
+OUTRANGEOUS V2.6 — actualización sobre V2.5 / V2.5.1
+
+1. Guarda una copia de tu repositorio actual.
+2. Descomprime este ZIP y sustituye los siete archivos de la aplicación en la raíz de tu repositorio de GitHub Pages.
+3. No sustituyas firebase-config.js, database.rules.json, questions.json ni interval-chart.js. Este ZIP no los incluye. No hace falta modificar Firebase ni su banco de preguntas.
+4. Confirma los cambios en main y espera a que se publique GitHub Pages. Recarga las páginas del profesor y del alumnado; si aún aparece V2.5, prueba una recarga sin caché o una ventana privada.
+5. Crea una partida NUEVA. En la sala de espera el alumnado verá la guía en euskera; al empezar la pregunta se oculta. Duración máxima: 60 segundos (si todos responden antes, se cierra la pregunta igualmente).
+6. Los botones −, coma y punto acompañan a los dos límites. − alterna el signo. Coma y punto insertan o cambian el separador decimal. En modo científico el exponente también tiene su propio botón −. Se mantiene la validación de hasta dos decimales (no usar separadores de miles); los exponentes son enteros.
+
+Prueba recomendada: entrar con un iPhone y otro dispositivo, comprobar la guía,
+iniciar una pregunta, escribir -2,5 y -1.25, probar un exponente negativo,
+comprobar la cuenta atrás de 60 s y enviar la respuesta.
+
+Base utilizada: Outrangeous_V2_5_1.zip.
+Verificaciones: sintaxis de módulos JS, IDs de HTML y pruebas unitarias de
+edición de signos y separadores y normalización (con un sustituto de Decimal).
+No se ha podido ejecutar una prueba de navegador real ni comprobar Firebase
+en directo o el teclado de un iPhone.
